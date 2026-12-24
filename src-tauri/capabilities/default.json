@@ -1,0 +1,12 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "MemeDock 主窗口最小权限：核心默认事件/窗口能力 + 原生打开对话框（导入文件多选与文件夹选择均用 dialog:allow-open）",
+  "windows": [
+    "main"
+  ],
+  "permissions": [
+    "core:default",
+    "dialog:allow-open"
+  ]
+}

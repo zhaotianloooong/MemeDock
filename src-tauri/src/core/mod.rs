@@ -1,0 +1,10 @@
+pub mod format_detect;
+pub mod drop_import;
+pub mod hash;
+pub mod importer;
+pub mod library_backup;
+pub mod library_export;
+pub mod pool;
+pub mod slim;
+pub mod pinyin_util;
+pub mod thumbnail;

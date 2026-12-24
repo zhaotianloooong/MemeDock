@@ -1,0 +1,30 @@
+{
+  "name": "memedock",
+  "private": true,
+  "version": "0.1.0-beta.1",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc --noEmit && vite build --configLoader native",
+    "preview": "vite preview",
+    "test:ui": "vitest run tests/libraryTransfer.spec.mjs",
+    "tauri": "tauri"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "2.13.0",
+    "@tauri-apps/plugin-dialog": "2.9.0",
+    "vue": "3.5.48"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "4.3.5",
+    "@tauri-apps/cli": "2.13.1",
+    "@vitejs/plugin-vue": "6.1.2",
+    "@vue/test-utils": "^2.6.0",
+    "happy-dom": "^21.0.4",
+    "tailwindcss": "4.3.5",
+    "typescript": "~5.9.3",
+    "vite": "8.4.4",
+    "vitest": "^5.1.2",
+    "vue-tsc": "3.4.3"
+  }
+}

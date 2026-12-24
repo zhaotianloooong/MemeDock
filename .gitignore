@@ -1,0 +1,53 @@
+# 依赖与编译产物
+node_modules/
+dist/
+src-tauri/target/
+src-tauri/gen/
+.cargo/
+.cargo-target/
+.release-target/
+.build-output/
+.build-probe/
+release/
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.rlib
+*.rmeta
+*.pdb
+*.dll
+*.exe
+*.msi
+*.msix
+
+# 本地测试输出
+.tmp-rust-tests/
+
+# 系统、编辑器与日志
+.DS_Store
+*.log
+
+# 本地数据库与便携数据（含 SQLite 的 WAL/SHM/journal 附属文件）
+MemeDockData/
+/data/
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.sqlite-*
+
+# 压缩包与安装/便携分发包
+*.zip
+*.7z
+*.rar
+*.tar
+*.gz
+*.bz2
+*.xz
+*.zst
+*.tgz
+
+# meow-memory 的记忆库（隐藏目录，含不可恢复数据；不提交、不清理）
+.dsh-meow/

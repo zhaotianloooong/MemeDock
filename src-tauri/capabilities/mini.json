@@ -1,0 +1,23 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "mini",
+  "description": "MemeDock 迷你窗口最小权限（M2 起，M3 沿用）：不含 core:default / dialog；仅窗口自身显隐、置顶、拖拽移动、焦点、事件监听与快捷键查询。M3 的原生文件拖入复用事件监听，导入/粘贴/快捷键注册/定位/同步仍在 Rust 侧，不开放前端文件系统、shell 或对话框权限。",
+  "windows": [
+    "mini"
+  ],
+  "permissions": [
+    "core:event:allow-listen",
+    "core:event:allow-unlisten",
+    "core:window:allow-hide",
+    "core:window:allow-show",
+    "core:window:allow-set-focus",
+    "core:window:allow-is-focused",
+    "core:window:allow-is-visible",
+    "core:window:allow-set-always-on-top",
+    "core:window:allow-start-dragging",
+    "core:window:allow-set-position",
+    "global-shortcut:allow-is-registered",
+    "global-shortcut:allow-register",
+    "global-shortcut:allow-unregister"
+  ]
+}
